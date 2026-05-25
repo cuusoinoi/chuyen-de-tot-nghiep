@@ -1,0 +1,297 @@
+{
+  "pipeline": "CodeBERT + GCN-RFEMLP + Fusion MLP (multi-class)",
+  "num_classes": 12,
+  "codebert": {
+    "max_length": 512,
+    "feature_dim": 768,
+    "tokenization": "glmf"
+  },
+  "gcn": {
+    "hidden_dim": 192,
+    "num_layers": 3,
+    "dropout": 0.3,
+    "biaff_dim": 64,
+    "arch": "joern_rgcn",
+    "in_dim": 1,
+    "type_embed_dim": 128,
+    "num_node_types": 486,
+    "n2v_dim": 0,
+    "node_features": "learned"
+  },
+  "rfemlp": {
+    "in_dim": 64,
+    "hidden_dim": 128
+  },
+  "fusion": {
+    "head": "mlp",
+    "input_dim": 896,
+    "zscore_concat": true,
+    "hidden1": 512,
+    "hidden2": 256,
+    "dropout": 0.3
+  },
+  "label_map": {
+    "0": "safe",
+    "9": "sql_injection",
+    "1": "command_injection",
+    "2": "cwe_129",
+    "7": "format_string",
+    "3": "cwe_23",
+    "4": "cwe_36",
+    "5": "cwe_470",
+    "11": "xss",
+    "8": "http_splitting",
+    "6": "external_config",
+    "10": "xpath_injection"
+  },
+  "test_metrics": {
+    "accuracy": 0.9188,
+    "precision_macro": 0.8065,
+    "recall_macro": 0.9321,
+    "f1_macro": 0.8603,
+    "per_class": {
+      "safe": {
+        "precision": 1.0,
+        "recall": 0.9077,
+        "f1": 0.9516,
+        "support": 2048
+      },
+      "command_injection": {
+        "precision": 0.8448,
+        "recall": 0.8448,
+        "f1": 0.8448,
+        "support": 58
+      },
+      "cwe_129": {
+        "precision": 0.7675,
+        "recall": 1.0,
+        "f1": 0.8685,
+        "support": 208
+      },
+      "cwe_23": {
+        "precision": 0.7439,
+        "recall": 0.9104,
+        "f1": 0.8188,
+        "support": 67
+      },
+      "cwe_36": {
+        "precision": 0.7258,
+        "recall": 0.8182,
+        "f1": 0.7692,
+        "support": 55
+      },
+      "cwe_470": {
+        "precision": 0.8364,
+        "recall": 0.9583,
+        "f1": 0.8932,
+        "support": 48
+      },
+      "external_config": {
+        "precision": 0.6197,
+        "recall": 1.0,
+        "f1": 0.7652,
+        "support": 44
+      },
+      "format_string": {
+        "precision": 0.7297,
+        "recall": 0.9818,
+        "f1": 0.8372,
+        "support": 55
+      },
+      "http_splitting": {
+        "precision": 0.8322,
+        "recall": 0.9754,
+        "f1": 0.8981,
+        "support": 122
+      },
+      "sql_injection": {
+        "precision": 0.8327,
+        "recall": 0.9067,
+        "f1": 0.8681,
+        "support": 225
+      },
+      "xpath_injection": {
+        "precision": 0.898,
+        "recall": 0.898,
+        "f1": 0.898,
+        "support": 49
+      },
+      "xss": {
+        "precision": 0.8472,
+        "recall": 0.9839,
+        "f1": 0.9104,
+        "support": 62
+      }
+    },
+    "confusion_matrix": [
+      [
+        1859,
+        3,
+        63,
+        6,
+        9,
+        9,
+        3,
+        20,
+        24,
+        40,
+        3,
+        9
+      ],
+      [
+        0,
+        49,
+        0,
+        2,
+        2,
+        0,
+        4,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        208,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        61,
+        1,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        4,
+        45,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        46,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        44,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        54,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        119,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        0,
+        9,
+        5,
+        0,
+        2,
+        0,
+        0,
+        204,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        44,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        61
+      ]
+    ]
+  }
+}

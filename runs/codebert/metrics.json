@@ -1,0 +1,268 @@
+{
+  "test_accuracy": 0.9201,
+  "test_precision_macro": 0.8288,
+  "test_recall_macro": 0.9233,
+  "test_f1_macro": 0.8665,
+  "best_val_f1_macro": 0.8706,
+  "per_class": {
+    "safe": {
+      "precision": 1.0,
+      "recall": 0.9082,
+      "f1": 0.9519,
+      "support": 2048
+    },
+    "command_injection": {
+      "precision": 0.9216,
+      "recall": 0.8103,
+      "f1": 0.8624,
+      "support": 58
+    },
+    "cwe_129": {
+      "precision": 0.7675,
+      "recall": 1.0,
+      "f1": 0.8685,
+      "support": 208
+    },
+    "cwe_23": {
+      "precision": 0.8594,
+      "recall": 0.8209,
+      "f1": 0.8397,
+      "support": 67
+    },
+    "cwe_36": {
+      "precision": 0.7188,
+      "recall": 0.8364,
+      "f1": 0.7731,
+      "support": 55
+    },
+    "cwe_470": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.75,
+      "support": 48
+    },
+    "external_config": {
+      "precision": 0.9348,
+      "recall": 0.9773,
+      "f1": 0.9556,
+      "support": 44
+    },
+    "format_string": {
+      "precision": 0.7297,
+      "recall": 0.9818,
+      "f1": 0.8372,
+      "support": 55
+    },
+    "http_splitting": {
+      "precision": 0.8176,
+      "recall": 0.9918,
+      "f1": 0.8963,
+      "support": 122
+    },
+    "sql_injection": {
+      "precision": 0.797,
+      "recall": 0.96,
+      "f1": 0.871,
+      "support": 225
+    },
+    "xpath_injection": {
+      "precision": 0.9333,
+      "recall": 0.8571,
+      "f1": 0.8936,
+      "support": 49
+    },
+    "xss": {
+      "precision": 0.8657,
+      "recall": 0.9355,
+      "f1": 0.8992,
+      "support": 62
+    }
+  },
+  "confusion_matrix": [
+    [
+      1860,
+      3,
+      63,
+      6,
+      9,
+      9,
+      3,
+      20,
+      24,
+      39,
+      3,
+      9
+    ],
+    [
+      0,
+      47,
+      0,
+      0,
+      3,
+      4,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      208,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      55,
+      1,
+      5,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      46,
+      3,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      43,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      54,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      121,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      5,
+      2,
+      0,
+      0,
+      0,
+      216,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      2,
+      42,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3,
+      0,
+      0,
+      58
+    ]
+  ],
+  "hyperparams": {
+    "tokenization": "glmf",
+    "batch_size": 32,
+    "lr": 2e-05,
+    "epochs_cap": 30,
+    "patience": 5,
+    "max_length": 512,
+    "optimizer": "AdamW",
+    "model_name": "microsoft/codebert-base",
+    "cache_encodings": true,
+    "num_workers": 0,
+    "fp16_amp": true,
+    "device": "cuda",
+    "num_labels": 12,
+    "preset": "paper"
+  },
+  "paper_note": "Hussain et al.: GLMF tokenization; fine-tune CodeBERT batch 32, lr 1e-3, 50 epochs, early stopping. Đồ án: GLMF = tiền xử lý + RoBERTa BPE (xấp xỉ); AdamW + linear warmup là biến thể thực tế phổ biến."
+}

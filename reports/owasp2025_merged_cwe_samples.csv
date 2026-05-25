@@ -1,0 +1,12 @@
+cwe_id,cwe_num,owasp_2025,vuln_class,merged_juliet_samples,merged_sard_samples,merged_total_samples,merged_vuln_samples,merged_safe_samples
+CWE-15,15,A02_2025,external_config,196,565,761,296,465
+CWE-23,23,A01_2025,cwe_23,178,710,888,447,441
+CWE-36,36,A01_2025,cwe_36,179,625,804,365,439
+CWE-78,78,A05_2025,command_injection,227,639,866,383,483
+CWE-80,80,A05_2025,xss,270,841,1111,413,698
+CWE-89,89,A05_2025,sql_injection,1451,3331,4782,1508,3274
+CWE-113,113,A05_2025,http_splitting,1177,1890,3067,813,2254
+CWE-129,129,A05_2025,cwe_129,1872,3269,5141,1388,3753
+CWE-134,134,A05_2025,format_string,474,951,1425,363,1062
+CWE-470,470,A05_2025,cwe_470,237,588,825,323,502
+CWE-643,643,A05_2025,xpath_injection,351,680,1031,327,704

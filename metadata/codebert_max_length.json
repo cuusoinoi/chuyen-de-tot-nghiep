@@ -1,0 +1,12 @@
+{
+  "max_length_chosen": 512,
+  "max_length_recommended": 512,
+  "script_default_if_omit_flag": 256,
+  "model_max_positions": 512,
+  "split_surveyed": "train",
+  "tokenization": "glmf",
+  "pct_no_truncate_at_chosen": 67.34,
+  "pct_no_truncate_at_256": 35.65,
+  "pct_no_truncate_at_512": 67.34,
+  "note": "Sửa max_length_chosen trước Bước 11. Train/extract: đọc file này (xem HUONG_DAN.md). Không bỏ --max_length và trông chờ 256 nếu đã chọn giá trị khác."
+}

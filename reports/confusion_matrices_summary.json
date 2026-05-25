@@ -1,0 +1,31 @@
+{
+  "num_classes": 12,
+  "branches": [
+    {
+      "branch": "CodeBERT",
+      "metrics": "runs\\codebert\\metrics.json",
+      "status": "ok",
+      "accuracy": 0.9201,
+      "png_counts": "runs\\codebert\\confusion_matrix.png",
+      "png_normalized": "runs\\codebert\\confusion_matrix_normalized.png"
+    },
+    {
+      "branch": "GCN → RFEMLP",
+      "metrics": "runs\\gcn_rfemlp\\metrics.json",
+      "status": "ok",
+      "accuracy": 0.7593,
+      "png_counts": "runs\\gcn_rfemlp\\confusion_matrix.png",
+      "png_normalized": "runs\\gcn_rfemlp\\confusion_matrix_normalized.png"
+    },
+    {
+      "branch": "Fusion",
+      "metrics": "runs\\fusion\\metrics.json",
+      "status": "ok",
+      "accuracy": 0.9188,
+      "png_counts": "runs\\fusion\\confusion_matrix.png",
+      "png_normalized": "runs\\fusion\\confusion_matrix_normalized.png"
+    }
+  ],
+  "combined_counts_png": "reports\\confusion_matrices_combined_counts.png",
+  "combined_normalized_png": "reports\\confusion_matrices_combined_normalized.png"
+}

@@ -1,0 +1,18 @@
+{
+  "paper_style": true,
+  "tree_max_leaf_nodes": 512,
+  "near_dup_threshold": 0.95,
+  "outlier_z": 3.0,
+  "min_code_chars": 15,
+  "seed": 42,
+  "counts": {
+    "input_rows": 82396,
+    "missing_empty": 0,
+    "invalid_label": 0,
+    "exact_duplicate": 50395,
+    "near_duplicate": 11249,
+    "outlier_or_too_short": 51,
+    "final": 20701
+  },
+  "normalization_note": "Z-score outlier rule applied per label_id on log1p(code length). Global Z-scaling of learned features is done at training time (e.g. RFEMLP scaler)."
+}

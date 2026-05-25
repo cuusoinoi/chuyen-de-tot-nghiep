@@ -1,0 +1,14 @@
+{
+  "0": "safe",
+  "9": "sql_injection",
+  "1": "command_injection",
+  "2": "cwe_129",
+  "7": "format_string",
+  "3": "cwe_23",
+  "4": "cwe_36",
+  "5": "cwe_470",
+  "11": "xss",
+  "8": "http_splitting",
+  "6": "external_config",
+  "10": "xpath_injection"
+}

@@ -1,0 +1,5 @@
+{
+  "tokenization": "glmf",
+  "description": "glmf = Greedy Longest-Match-First preprocessing + RoBERTa BPE; raw = chỉ RoBERTaTokenizer trên mã gốc.",
+  "max_length": 512
+}

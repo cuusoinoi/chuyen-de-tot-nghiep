@@ -1,0 +1,25 @@
+cwe_id,vuln_class,owasp_group,count
+CWE-129,cwe_129,A05_2025,2664
+CWE-89,sql_injection,A05_2025,2552
+CWE-113,http_splitting,A05_2025,1332
+CWE-134,format_string,A05_2025,666
+CWE-80,xss,A05_2025,666
+CWE-23,cwe_23,A01_2025,607
+CWE-36,cwe_36,A01_2025,526
+CWE-78,command_injection,A05_2025,517
+CWE-15,external_config,A02_2025,444
+CWE-470,cwe_470,A05_2025,444
+CWE-643,xpath_injection,A05_2025,444
+
+--- BY CLASS ---,,,
+,cwe_129,,2664
+,sql_injection,,2552
+,http_splitting,,1332
+,format_string,,666
+,xss,,666
+,cwe_23,,607
+,cwe_36,,526
+,command_injection,,517
+,external_config,,444
+,cwe_470,,444
+,xpath_injection,,444

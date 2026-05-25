@@ -1,0 +1,270 @@
+{
+  "best_val_f1_macro": 0.8745,
+  "test": {
+    "accuracy": 0.9188,
+    "precision_macro": 0.8065,
+    "recall_macro": 0.9321,
+    "f1_macro": 0.8603,
+    "per_class": {
+      "safe": {
+        "precision": 1.0,
+        "recall": 0.9077,
+        "f1": 0.9516,
+        "support": 2048
+      },
+      "command_injection": {
+        "precision": 0.8448,
+        "recall": 0.8448,
+        "f1": 0.8448,
+        "support": 58
+      },
+      "cwe_129": {
+        "precision": 0.7675,
+        "recall": 1.0,
+        "f1": 0.8685,
+        "support": 208
+      },
+      "cwe_23": {
+        "precision": 0.7439,
+        "recall": 0.9104,
+        "f1": 0.8188,
+        "support": 67
+      },
+      "cwe_36": {
+        "precision": 0.7258,
+        "recall": 0.8182,
+        "f1": 0.7692,
+        "support": 55
+      },
+      "cwe_470": {
+        "precision": 0.8364,
+        "recall": 0.9583,
+        "f1": 0.8932,
+        "support": 48
+      },
+      "external_config": {
+        "precision": 0.6197,
+        "recall": 1.0,
+        "f1": 0.7652,
+        "support": 44
+      },
+      "format_string": {
+        "precision": 0.7297,
+        "recall": 0.9818,
+        "f1": 0.8372,
+        "support": 55
+      },
+      "http_splitting": {
+        "precision": 0.8322,
+        "recall": 0.9754,
+        "f1": 0.8981,
+        "support": 122
+      },
+      "sql_injection": {
+        "precision": 0.8327,
+        "recall": 0.9067,
+        "f1": 0.8681,
+        "support": 225
+      },
+      "xpath_injection": {
+        "precision": 0.898,
+        "recall": 0.898,
+        "f1": 0.898,
+        "support": 49
+      },
+      "xss": {
+        "precision": 0.8472,
+        "recall": 0.9839,
+        "f1": 0.9104,
+        "support": 62
+      }
+    },
+    "confusion_matrix": [
+      [
+        1859,
+        3,
+        63,
+        6,
+        9,
+        9,
+        3,
+        20,
+        24,
+        40,
+        3,
+        9
+      ],
+      [
+        0,
+        49,
+        0,
+        2,
+        2,
+        0,
+        4,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        208,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        61,
+        1,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        4,
+        45,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        46,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        44,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        54,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        119,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        0,
+        9,
+        5,
+        0,
+        2,
+        0,
+        0,
+        204,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        44,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        61
+      ]
+    ]
+  },
+  "config": {
+    "head": "mlp",
+    "input_dim": 896,
+    "num_classes": 12,
+    "epochs_run": 18,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler_patience": 4,
+    "patience": 12,
+    "class_weights_file": "metadata/class_weights.json",
+    "loss": "cross_entropy",
+    "hidden1": 512,
+    "hidden2": 256,
+    "dropout": 0.3
+  },
+  "training_time_sec": 12.9
+}

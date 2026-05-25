@@ -1,0 +1,7 @@
+{
+  "train_oversampled_csv": false,
+  "train_rows_original": 14625,
+  "train_rows_in_pipeline": 14625,
+  "smote_fusion_recommended": true,
+  "note": "SMOTE chỉ trên vector 896-d train trong build_fusion_dataset.py; không nhân CPG/Joern."
+}

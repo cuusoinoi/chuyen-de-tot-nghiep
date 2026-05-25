@@ -1,0 +1,18 @@
+{
+  "head": "qcnn",
+  "input_dim": 896,
+  "n_qubits": 4,
+  "n_qlayers": 2,
+  "seq_len": 8,
+  "d_model": 64,
+  "n_heads": 4,
+  "n_classes": 12,
+  "classical_slots": 7,
+  "pennylane_device": "default.qubit",
+  "encoding": "AngleEmbedding-Y + StronglyEntanglingLayers",
+  "readout": "PauliZ expectations",
+  "attn_dropout": 0.1,
+  "loss": "CrossEntropyLoss",
+  "optimizer": "Adam",
+  "weight_decay": 0.0001
+}

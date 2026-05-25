@@ -1,0 +1,264 @@
+{
+  "num_classes": 12,
+  "test_accuracy": 0.7593,
+  "test_f1_macro": 0.5437,
+  "best_val_f1_macro": 0.5561,
+  "rfe_features_selected": 64,
+  "loss": "ce",
+  "class_weights_file": "metadata/class_weights.json",
+  "per_class": {
+    "safe": {
+      "precision": 0.9994,
+      "recall": 0.8013,
+      "f1": 0.8894,
+      "support": 2048
+    },
+    "command_injection": {
+      "precision": 0.6,
+      "recall": 0.3621,
+      "f1": 0.4516,
+      "support": 58
+    },
+    "cwe_129": {
+      "precision": 0.6384,
+      "recall": 0.9423,
+      "f1": 0.7612,
+      "support": 208
+    },
+    "cwe_23": {
+      "precision": 0.4343,
+      "recall": 0.6418,
+      "f1": 0.5181,
+      "support": 67
+    },
+    "cwe_36": {
+      "precision": 0.6154,
+      "recall": 0.2909,
+      "f1": 0.3951,
+      "support": 55
+    },
+    "cwe_470": {
+      "precision": 0.5789,
+      "recall": 0.4583,
+      "f1": 0.5116,
+      "support": 48
+    },
+    "external_config": {
+      "precision": 0.3692,
+      "recall": 0.5455,
+      "f1": 0.4404,
+      "support": 44
+    },
+    "format_string": {
+      "precision": 0.1913,
+      "recall": 0.9636,
+      "f1": 0.3193,
+      "support": 55
+    },
+    "http_splitting": {
+      "precision": 0.6333,
+      "recall": 0.7787,
+      "f1": 0.6985,
+      "support": 122
+    },
+    "sql_injection": {
+      "precision": 0.634,
+      "recall": 0.5467,
+      "f1": 0.5871,
+      "support": 225
+    },
+    "xpath_injection": {
+      "precision": 0.5111,
+      "recall": 0.4694,
+      "f1": 0.4894,
+      "support": 49
+    },
+    "xss": {
+      "precision": 0.319,
+      "recall": 0.8387,
+      "f1": 0.4622,
+      "support": 62
+    }
+  },
+  "confusion_matrix": [
+    [
+      1641,
+      11,
+      111,
+      9,
+      10,
+      16,
+      8,
+      65,
+      46,
+      67,
+      22,
+      42
+    ],
+    [
+      0,
+      21,
+      0,
+      9,
+      0,
+      0,
+      3,
+      18,
+      0,
+      3,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      196,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      43,
+      0,
+      0,
+      2,
+      17,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      12,
+      16,
+      0,
+      3,
+      17,
+      1,
+      1,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      22,
+      3,
+      20,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24,
+      12,
+      0,
+      0,
+      0,
+      8
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      53,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      95,
+      0,
+      0,
+      24
+    ],
+    [
+      1,
+      2,
+      0,
+      26,
+      0,
+      0,
+      7,
+      48,
+      2,
+      123,
+      0,
+      16
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      18,
+      1,
+      0,
+      23,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      5,
+      0,
+      0,
+      52
+    ]
+  ],
+  "hyperparams": {
+    "lr": 0.0005,
+    "momentum": 0.9,
+    "mlp_epochs_cap": 300,
+    "batch_size": 64,
+    "patience": 30,
+    "hidden_dim": 128,
+    "rfe_n_features": 64
+  },
+  "paper_note": "Hussain et al.: RFE+DT; Table 2 thử SGD+MSE ('selection 7'); một đoạn experimental setup nêu cross-entropy + momentum 0.9 + lr 0.005 — mâu thuẫn với MSE. Đồ án mặc định --loss ce; --loss mse để gần selection 7 (ablation).",
+  "thesis_default_rationale": "Cross-entropy đa lớp + class weights ổn định hơn MSE+one-hot khi mất cân bằng; lr=5e-4 và 300 epochs/early stopping 30 bám mô tả siêu tham số MLP trong bài."
+}

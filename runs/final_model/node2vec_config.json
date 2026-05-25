@@ -1,0 +1,19 @@
+{
+  "dimensions": 64,
+  "walk_length": 80,
+  "num_walks": 10,
+  "p": 1.0,
+  "q": 1.0,
+  "window": 10,
+  "negative": 5,
+  "workers": 1,
+  "graph_jobs": 6,
+  "batch_words": 4,
+  "seed": 42,
+  "references": [
+    "Grover & Leskovec (2016) node2vec — biased random walks; Table 1 / §4.1: walk_length=80, num_walks=10 cho BlogCatalog / other networks.",
+    "Skip-gram + negative sampling: Word2Vec (Mikolov et al.); node2vec dùng Gensim với sg=1.",
+    "p,q: điều chỉnh BFS/DFS; p=1,q=1 tương đương DeepWalk trên đồ thị vô hướng."
+  ],
+  "note": "Hussain et al. (Sci Rep 2024) mô tả node2vec ở mức khái niệm; siêu tham số chi tiết căn cứ Grover & Leskovec (2016) và docs gói `node2vec`."
+}
